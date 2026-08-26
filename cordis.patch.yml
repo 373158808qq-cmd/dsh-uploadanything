@@ -1,0 +1,5 @@
+# dsh-upload bundle patch: selects this package as a profile layer and
+# registers the dsh-upload plugin row (host + client halves).
+- insert:
+    - id: dsh-upload
+      name: dsh-upload
