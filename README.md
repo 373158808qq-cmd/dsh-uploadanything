@@ -2,6 +2,21 @@
 
 **English** | [中文](./README.zh.md)
 
+<p align="center">
+  <a href="https://github.com/373158808qq-cmd/dsh-uploadanything"><img alt="GitHub stars" src="https://img.shields.io/github/stars/373158808qq-cmd/dsh-uploadanything?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/373158808qq-cmd/dsh-uploadanything/forks"><img alt="GitHub forks" src="https://img.shields.io/github/forks/373158808qq-cmd/dsh-uploadanything?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/373158808qq-cmd/dsh-uploadanything/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/373158808qq-cmd/dsh-uploadanything?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/373158808qq-cmd/dsh-uploadanything/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/373158808qq-cmd/dsh-uploadanything?style=for-the-badge&logo=github"></a>
+  <br>
+  <img alt="Node" src="https://img.shields.io/badge/Node.js-%E2%89%A522-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="DSH" src="https://img.shields.io/badge/DeepSeek_Harness-plugin-8A2BE2?style=for-the-badge&logo=deepseek&logoColor=white">
+  <img alt="drag & drop" src="https://img.shields.io/badge/drag_%26_drop-upload-4F8EF7?style=for-the-badge&logo=dropbox&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="docs/demo.gif" alt="dsh-upload in action — drag a file into the chat, the file is saved and an @mention is inserted" width="720">
+</p>
+
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) web-surface plugin.
 After installing it you can drop **any non-image file** (Excel, PDF, txt, zip…) directly into
 the chat composer. The file is saved into the current session's workspace and an
