@@ -1,5 +1,7 @@
 # dsh-upload — 在 DSH 聊天框拖拽上传任意文件
 
+[English](./README.md) | **中文**
+
 `dsh-upload` 是 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）的浏览器界面插件。安装了它，你就可以**把图片之外的任意文件（Excel、PDF、txt、zip…）直接拖进聊天输入框**，文件会被保存到当前会话的工作区，并在输入框自动插入 `@文件名` 引用——智能体据此就能读取、处理它。
 
 > 拖入文件 = "请读这个文件"；**不会生成副本、不会覆盖已有同名文件**（已存在则直接引用）。
