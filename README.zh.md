@@ -2,6 +2,21 @@
 
 [English](./README.md) | **中文**
 
+<p align="center">
+  <a href="https://github.com/373158808qq-cmd/dsh-uploadanything"><img alt="GitHub stars" src="https://img.shields.io/github/stars/373158808qq-cmd/dsh-uploadanything?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/373158808qq-cmd/dsh-uploadanything/forks"><img alt="GitHub forks" src="https://img.shields.io/github/forks/373158808qq-cmd/dsh-uploadanything?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/373158808qq-cmd/dsh-uploadanything/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/373158808qq-cmd/dsh-uploadanything?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/373158808qq-cmd/dsh-uploadanything/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/373158808qq-cmd/dsh-uploadanything?style=for-the-badge&logo=github"></a>
+  <br>
+  <img alt="Node" src="https://img.shields.io/badge/Node.js-%E2%89%A522-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="DSH" src="https://img.shields.io/badge/DeepSeek_Harness-plugin-8A2BE2?style=for-the-badge&logo=deepseek&logoColor=white">
+  <img alt="drag & drop" src="https://img.shields.io/badge/drag_%26_drop-upload-4F8EF7?style=for-the-badge&logo=dropbox&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="docs/demo.gif" alt="dsh-upload 效果演示：把文件拖进聊天框，自动保存并插入 @引用" width="720">
+</p>
+
 `dsh-upload` 是 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）的浏览器界面插件。安装了它，你就可以**把图片之外的任意文件（Excel、PDF、txt、zip…）直接拖进聊天输入框**，文件会被保存到当前会话的工作区，并在输入框自动插入 `@文件名` 引用——智能体据此就能读取、处理它。
 
 > 拖入文件 = "请读这个文件"；**不会生成副本、不会覆盖已有同名文件**（已存在则直接引用）。
