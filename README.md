@@ -1,5 +1,7 @@
 # dsh-upload — drag & drop any file into the DSH web chat
 
+**English** | [中文](./README.zh.md)
+
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) web-surface plugin.
 After installing it you can drop **any non-image file** (Excel, PDF, txt, zip…) directly into
 the chat composer. The file is saved into the current session's workspace and an
