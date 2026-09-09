@@ -1,6 +1,6 @@
 {
   "name": "dsh-upload",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Drag & drop any file into the DeepSeek Harness web chat: saves it to the session workspace and inserts an @mention for the agent to read.",
   "type": "module",
   "main": "lib/index.js",
@@ -30,7 +30,7 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "^4.0.1"
+    "@deepseek-ai/cordis": "^4.0.2"
   },
   "keywords": [
     "dsh",
